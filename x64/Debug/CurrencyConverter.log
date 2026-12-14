@@ -1,0 +1,12 @@
+﻿  moc mainwindow.h
+  moc ratesclient.h
+  exchangeio.cpp
+  main.cpp
+  mainwindow.cpp
+  ratesclient.cpp
+  ratesdata.cpp
+  moc_mainwindow.cpp
+  moc_ratesclient.cpp
+  CurrencyConverter.vcxproj -> C:\Users\Вячеслав\source\repos\CurrencyConverter\x64\Debug\CurrencyConverter.exe
+  "pwsh.exe" не является внутренней или внешней
+  командой, исполняемой программой или пакетным файлом.
